@@ -50,10 +50,47 @@ Storage                            ██████████ 10%
 
 ---
 
+## Girus Interactive Labs
+
+[Girus](https://girus.io) is an open-source local lab platform by LINUXtips that provides guided, interactive Kubernetes exercises with in-browser terminals and automatic validation. Use Girus **before** each CKA lab as a warm-up.
+
+### Girus Quick Start
+
+```bash
+# Check if Girus cluster is running
+girus list clusters
+
+# If not running, create it
+girus create cluster
+
+# Open the web interface
+xdg-open http://localhost:8000
+
+# List available Kubernetes labs
+girus lab list | grep kubernetes
+```
+
+### Girus Lab → CKA Lab Mapping
+
+| Girus Lab ID | Command to Start | CKA Lab Covered |
+|-------------|-----------------|-----------------|
+| `kubernetes-fundamentos` | `girus lab start kubernetes-fundamentos` | Lab 1, Lab 2 (cluster basics) |
+| `kubernetes-deployments` | `girus lab start kubernetes-deployments` | Lab 7 (rolling updates, rollback) |
+| `kubernetes-deployment` | `girus lab start kubernetes-deployment` | Lab 7 (deployment challenge) |
+| `kubernetes-servicos-redes` | `girus lab start kubernetes-servicos-redes` | Lab 10 (services, DNS) |
+| `kubernetes-configmaps-secrets` | `girus lab start kubernetes-configmaps-secrets` | Lab 8 (ConfigMaps, Secrets) |
+| `kubernetes-cronjobs` | `girus lab start kubernetes-cronjobs` | Lab 9 (scheduling) |
+| `kubernetes-exploracao-recursos` | `girus lab start kubernetes-exploracao-recursos` | Lab 13 (troubleshooting speed) |
+
+> **Step-by-step Girus guides:** See [labs/girus-warmups.md](./labs/girus-warmups.md) for detailed exercises with expected outputs, validation checklists, and troubleshooting tips for each Girus lab.
+
+---
+
 ## Tools Required
 
 | Tool | Purpose | Install on Kali Linux |
 |------|---------|-----------------------|
+| `girus` | Interactive lab platform (warm-ups) | `curl -sSL girus.linuxtips.io \| bash` |
 | `kubectl` | K8s CLI | `sudo apt install kubectl` |
 | `kubeadm` | Cluster bootstrap | `sudo apt install kubeadm` |
 | `kubelet` | Node agent | `sudo apt install kubelet` |
