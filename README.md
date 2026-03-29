@@ -202,6 +202,17 @@ Study in weight order -- focus heaviest domains first:
 
 ---
 
+## Related Projects
+
+| Project | Relationship |
+|---------|-------------|
+| [lpic3-study-lab](https://github.com/triplom/lpic3-study-lab) | **Strongest overlap** — LPIC-3 305 Virtualization & Containerization (Docker, KVM, LXC) and LPIC-OT 701 DevOps (Kubernetes, Helm, Prometheus) cover much of the same ground as CKA. Study 305/701 alongside or before CKA for double coverage. |
+| [kali-hacking-lab](https://github.com/triplom/kali-hacking-lab) | **Security perspective** — CKA NetworkPolicy and RBAC are the defender side of attack surfaces explored in the hacking lab; understanding both gives a complete picture of cluster security |
+| [LearningGamification](https://github.com/triplom/LearningGamification) | **Deployment target** — Canton (DAML's ledger runtime) and the Educhain platform can be deployed on Kubernetes; this lab provides the cluster skills to run it in production |
+| [python_learning](https://github.com/triplom/python_learning) | **Scripting & automation** — Python is used for Kubernetes automation (`kubernetes` client library, custom controllers); Module 07 (Advanced Python) and Module 05 (OOP) are most relevant |
+
+---
+
 ## DescomplicandoKubernetes Cross-Reference
 
 Your LinuxTips course (github.com/triplom/DescomplicandoKubernetes) maps to CKA domains as follows:
